@@ -1,5 +1,5 @@
 /* =====================================================================
-   ZBUSS SAC - Tablas para una base YA CREADA (ej. ZZBUSZZ)
+   ZBUSS SAC - Tablas para una base YA CREADA (ej. TU_BASE)
    Para herramientas web / cuentas SIN permiso de CREATE DATABASE o CREATE LOGIN.
    No usa GO, ni USE, ni CREATE DATABASE, ni CREATE LOGIN.
    Pega TODO el script y ejecutalo una sola vez, sobre tu base.

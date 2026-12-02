@@ -7,7 +7,7 @@ import javax.swing.UIManager;
 
 /**
  * Sistema Automatizado de Boletería ZBUSS SAC.
- * Los datos se guardan en SQL Server (base ZZBUSZZ). La conexión se configura en BaseDatos.java.
+ * Los datos se guardan en SQL Server (base TU_BASE). La conexión se configura en BaseDatos.java.
  * Usuarios de prueba: admin / 1234 (Administrador) y vendedor / 1234 (Vendedor).
  */
 public class BoletaAVANCEProyecto {
